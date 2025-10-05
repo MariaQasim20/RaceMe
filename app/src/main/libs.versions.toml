@@ -1,0 +1,19 @@
+toml
+[versions]
+agp = "8.13.0"
+kotlin = "2.0.21"
+# ... (all your other versions)
+navigationUiKtx = "2.6.0"
+playServicesGames = "19.0.0" // ADD THIS LINE (or the latest version)
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+# ... (all your other libraries)
+androidx-navigation-ui-ktx = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "navigationUiKtx" }
+
+# ADD THE FOLLOWING LINES
+play-services-games-v2 = { group = "com.google.android.gms", name = "play-services-games-v2", version.ref = "playServicesGames" }
+
+[plugins]
+# ... (your plugins section)
+

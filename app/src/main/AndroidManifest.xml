@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RaceMe"
+        tools:targetApi="31">
+
+        <!-- Your existing RaceMeHomeActivity -->
+        <activity
+            android:name=".RaceMeHomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ADD THESE TWO NEW ACTIVITIES -->
+        <activity
+            android:name=".ChallengesActivity"
+            android:exported="false"
+            android:label="Challenges" />
+        <activity
+            android:name=".AchievementsActivity"
+            android:exported="false"
+            android:label="Achievements" />
+
+    </application>
+</manifest>
