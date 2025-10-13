@@ -10,7 +10,7 @@
     tools:context=".AchievementsActivity">
 
     <TextView
-        android:id="@+id/tvAchievementsTitle"
+        android:id="@+id/rvAchievements"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Achievements &amp; Badges"

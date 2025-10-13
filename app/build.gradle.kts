@@ -9,7 +9,7 @@ plugins {    id("com.android.application")
 
 android {
     namespace = "com.example.raceme"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.raceme"
@@ -22,6 +22,9 @@ android {
         vectorDrawables {
             useSupportLibrary = true
         }
+    }
+    buildFeatures {
+        viewBinding = true
     }
 
     buildTypes {
